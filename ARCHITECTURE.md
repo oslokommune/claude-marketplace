@@ -33,12 +33,12 @@ This document describes the architecture for Claude Code plugins and marketplace
 ┌─────────────────────────────────────────────────────────────────┐
 │                     Source Repositories                         │
 │                                                                 │
-│  ┌──────────────────┐  ┌──────────────────┐  ┌──────────────┐  │
-│  │kunstig-intelligens│  │golden-path-      │  │punkt         │  │
-│  │                  │  │boilerplate       │  │              │  │
-│  │ ai-platform      │  │ iac-platform     │  │ designsystem │  │
-│  │ plugin           │  │ plugin           │  │ plugin       │  │
-│  └──────────────────┘  └──────────────────┘  └──────────────┘  │
+│  ┌──────────────────┐  ┌──────────────┐                        │
+│  │kunstig-intelligens│  │punkt         │                        │
+│  │                  │  │              │                        │
+│  │ ai-platform      │  │ designsystem │                        │
+│  │ plugin           │  │ plugin       │                        │
+│  └──────────────────┘  └──────────────┘                        │
 └─────────────────────────────────────────────────────────────────┘
 ```
 
@@ -317,7 +317,6 @@ claude plugin marketplace add oslokommune/claude-marketplace
 
 # Install plugins
 claude plugin install ai-platform@dig
-claude plugin install iac-platform@dig
 ```
 
 ## DIG Plugin Distribution
@@ -325,8 +324,6 @@ claude plugin install iac-platform@dig
 | Plugin | Source Repository | Domain |
 |--------|-------------------|--------|
 | ai-platform | oslokommune/kunstig-intelligens | AI/Claude best practices |
-| iac-platform | oslokommune/golden-path-boilerplate | Terraform, infrastructure |
-| km-internal | oslokommune/golden-path-iac | Team workflows |
 | designsystem | oslokommune/punkt | Frontend, Punkt components |
 
 ## Key Principles
