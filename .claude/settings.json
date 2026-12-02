@@ -21,8 +21,6 @@
       "Bash(cat:*)",
       "Bash(claude plugin install ai-platform@dig)",
       "Bash(claude plugin install designsystem@dig)",
-      "Bash(claude plugin install iac-platform@dig)",
-      "Bash(claude plugin install km-internal@dig)",
       "Bash(claude plugin marketplace remove dig)",
       "Bash(docker exec:*)",
       "Bash(find:*)",
@@ -56,8 +54,6 @@
       "Skill(dig-ai-platform:subagent)",
       "Skill(dig-designsystem:*)",
       "Skill(dig-designsystem:punkt-docs)",
-      "Skill(dig-iac-platform:*)",
-      "Skill(dig-iac-platform:ok-boilerplate-templates)",
       "Skill(github-projects)",
       "Skill(project-overview)",
       "Skill(uv)"
@@ -89,7 +85,6 @@
   "enableAllProjectMcpServers": true,
   "enabledPlugins": {
     "ai-platform@dig": true,
-    "iac-platform@dig": true,
     "designsystem@dig": true
   },
   "extraKnownMarketplaces": {
