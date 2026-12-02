@@ -9,8 +9,6 @@ The marketplace is an **index only** - it points to plugins hosted in their sour
 | Plugin | Source Repository |
 |--------|-------------------|
 | ai-platform | [oslokommune/kunstig-intelligens](https://github.com/oslokommune/kunstig-intelligens) |
-| iac-platform | [oslokommune/golden-path-boilerplate](https://github.com/oslokommune/golden-path-boilerplate) |
-| km-internal | [oslokommune/golden-path-iac](https://github.com/oslokommune/golden-path-iac) |
 | designsystem | [oslokommune/punkt](https://github.com/oslokommune/punkt) |
 | claude-skills | [oslokommune/claude-skills](https://github.com/oslokommune/claude-skills) |
 | ide-til-produkt | [oslokommune/ide-til-produkt](https://github.com/oslokommune/ide-til-produkt) |
@@ -24,7 +22,6 @@ claude plugin marketplace add oslokommune/claude-marketplace
 
 # Install plugins
 claude plugin install ai-platform@dig
-claude plugin install iac-platform@dig
 ```
 
 ## For Plugin Developers
