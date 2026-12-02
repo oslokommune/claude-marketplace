@@ -1,13 +1,7 @@
 {
   "env": {
-    "CLAUDE_CODE_USE_BEDROCK": "1",
-    "ANTHROPIC_MODEL": "eu.anthropic.claude-opus-4-5-20251101-v1:0",
-    "AWS_REGION": "eu-central-1",
-    "AWS_DEFAULT_REGION": "eu-central-1",
     "DISABLE_BUG_COMMAND": "1",
-    "DISABLE_TELEMETRY": "1",
-    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "eu.anthropic.claude-3-haiku-20240307-v1:0",
-    "CLAUDE_CODE_SUBAGENT_MODEL": "eu.anthropic.claude-opus-4-5-20251101-v1:0"
+    "DISABLE_TELEMETRY": "1"
   },
   "includeCoAuthoredBy": false,
   "permissions": {
