@@ -1,10 +1,9 @@
 # Release Process
 
-This repository uses [release-please](https://github.com/googleapis/release-please) to automate releases for the three Claude Code plugins:
+This repository uses [release-please](https://github.com/googleapis/release-please) to automate releases for the Claude Code plugins:
 
 - `dig-ai-platform`
 - `dig-designsystem`
-- `dig-iac-platform`
 
 ## How It Works
 
@@ -21,7 +20,6 @@ Release Please tracks releases based on [Conventional Commits](https://www.conve
 ```bash
 git commit -m "feat(ai-platform): add new bedrock skill"
 git commit -m "fix(designsystem): correct punkt docs navigation"
-git commit -m "feat(iac-platform)!: breaking change to boilerplate templates"
 ```
 
 ### 2. Automatic Release PRs
