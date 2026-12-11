@@ -59,7 +59,7 @@
         "source": "github",
         "repo": "oslokommune/punkt-skills"
       },
-      "description": "Skills for using and developing the Punkt design system (Elements, React, CSS)",
+      "description": "Skills for designing, building and developing with the Punkt design system by Oslo kommune. Covers Punkt components (React and Elements), Punkt CSS, UX and form design, UX writing, accessibility and design review.",
       "author": {
         "name": "Team Designsystem"
       }
